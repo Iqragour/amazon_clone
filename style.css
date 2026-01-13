@@ -1,0 +1,243 @@
+/* ================================
+   AMAZON CLONE – FULL CSS
+   Author: Student Project
+   ================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #e3e6e6;
+}
+
+/* ================================
+   MAIN NAVBAR
+   ================================ */
+.nav-main {
+    height: 60px;
+    background-color: #131921;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff9900;
+    cursor: pointer;
+}
+
+.logo span {
+    font-size: 14px;
+    color: white;
+}
+
+.location small {
+    font-size: 12px;
+    color: #ccc;
+}
+
+.location b {
+    font-size: 14px;
+}
+
+/* ================================
+   SEARCH BAR
+   ================================ */
+.nav-search {
+    display: flex;
+    width: 50%;
+    height: 40px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.nav-search select {
+    width: 60px;
+    border: none;
+    background: #f3f3f3;
+}
+
+.nav-search input {
+    width: 100%;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.nav-search button {
+    width: 45px;
+    background: #febd69;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.nav-search:hover {
+    outline: 2px solid #ff9900;
+}
+
+/* ================================
+   NAV RIGHT
+   ================================ */
+.nav-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-item small {
+    font-size: 12px;
+}
+
+.nav-item b {
+    font-size: 14px;
+}
+
+.nav-cart {
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ================================
+   SUB NAVBAR
+   ================================ */
+.nav-sub {
+    background: #232f3e;
+    color: white;
+    display: flex;
+    gap: 20px;
+    padding: 10px 20px;
+    font-size: 14px;
+}
+
+.nav-sub a {
+    cursor: pointer;
+}
+
+.nav-sub a:hover {
+    text-decoration: underline;
+}
+
+/* ================================
+   HERO SECTION
+   ================================ */
+.hero {
+    height: 350px;
+    background: url("https://via.placeholder.com/1500x500") center/cover no-repeat;
+}
+
+/* ================================
+   SHOP SECTION
+   ================================ */
+.shop {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    margin-top: -100px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card p {
+    color: #007185;
+    margin-top: 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.card p:hover {
+    color: #c7511f;
+}
+
+/* ================================
+   FOOTER
+   ================================ */
+footer {
+    margin-top: 30px;
+    background: #131921;
+    color: white;
+}
+
+.foot-top {
+    background: #37475a;
+    text-align: center;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.foot-top:hover {
+    background: #485769;
+}
+
+.foot-links {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 40px 20px;
+    background: #232f3e;
+}
+
+.foot-links h4 {
+    margin-bottom: 10px;
+}
+
+.foot-links p {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #ddd;
+}
+
+.foot-links p:hover {
+    text-decoration: underline;
+}
+
+.foot-bottom {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+/* ================================
+   RESPONSIVE
+   ================================ */
+@media (max-width: 768px) {
+    .nav-search {
+        width: 100%;
+    }
+
+    .nav-right {
+        display: none;
+    }
+
+    .shop {
+        margin-top: 0;
+    }
+}
